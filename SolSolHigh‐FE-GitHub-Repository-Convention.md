@@ -4,6 +4,7 @@
 - 🔧 Fix : 버그 수정, 코드 리팩토링
 - 📐 Chore : 개발환경 세팅, 문서 작성, 배포 이슈
 - 📣 Merge : Pull Request, Merge 시 사용
+- 🙏 Request : FE 팀에(FE팀 내 서로, BE팀에서) 요청할 내용을 작성하는 문서에 달아줍니다.
 
 <br><br><br>
 
