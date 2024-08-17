@@ -1,4 +1,93 @@
-### 프로젝트 파일 구조
+
+
+### 컴포넌트 네이밍 컨벤션
+- 컴포넌트는 항상 파스칼 케이스로 선언합니다.
+- 컴포넌트 작성 시 기본적으로 `arrow function` 스타일로 작성합니다.
+- children을 props로 포함시킬 경우 `React.ReactNode`로 타이핑합니다.
+
+```ts
+# 예시 컴포넌트 컨벤션
+
+type TProps = {
+ children: React.ReactNode;
+}
+
+const ExampleComponent = (props: TProps) => {
+
+  return (
+     <>{props.children}</>
+  )
+}
+```
+
+<br/><br/>
+
+### 식별자 네이밍 컨벤션
+- props로 전달되는 핸들러 함수는 `on`으로 시작합니다.
+```ts
+interface IProps {
+  onClick: (event) => void;
+}
+
+function Component(props: IProps) {
+  return <></>;
+}
+
+const Component = (props: TProps) => <></>;
+```
+
+<br/><br/>
+
+- 상수는 스네이크 케이스를 활용해 대문자와 _ 를 사용해 선언합니다.
+
+```ts
+const THIS_IS_CONSTANT = 'string';
+```
+
+<br/><br/>
+
+### 타입 작성 컨벤션
+- 가능한 한, 대부분의 곳에서 명시적 타입 캐스팅을 사용합니다.
+- `ssh-web` 프로젝트 내 모든 타입은 `/interfaces` 폴더 내에서 정의합니다. 
+- 예외적으로, 재사용되지 않을 컴포넌트 타이핑은 컴포넌트 정의 파일에 작성하거나, 혹은 컴포넌트 작성 파일과 동일경로 내에서 type파일을 따로 빼서 작성해줍니다.
+- 필요에 따라, interfaces 아래에 도메인별 폴더를 만들어 타입을 정의할 수 있습니다.
+
+```
+/interfaces
+ ㄴapi.ts
+ ㄴ/도메인1폴더
+  ㄴindex.ts
+  ...
+
+```
+
+<br/>
+
+- Interface 선언은 접두사 `I`를 붙여 정의합니다.
+
+```ts
+interface IServer {
+  title: string;
+  value?: string;
+}
+```
+
+<br/>
+
+- type 선언은 접두사 `T`를 붙여 정의합니다.
+```ts
+type TServer = {
+  title: string;
+  value?: string;
+}
+```
+
+<br/><br/>
+
+
+---
+
+## 프로젝트 파일 구조
 ```
 .
 ├── public/
