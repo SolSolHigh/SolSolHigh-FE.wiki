@@ -93,6 +93,17 @@ type TServer = {
 
 <br/><br/>
 
+### 스토리북 작성 컨벤션
+- 각 컴포넌트의 스토리는 해당 컴포넌트 파일과 동일한 이름인, ComponentName.stories.tsx 형식으로 파일을 작성합니다.
+- 스토리북 파일은 src/stories 디렉토리 내에서 도메인별로 구분되어 관리됩니다. 예를 들어, Button 컴포넌트의 스토리북 파일은 src/stories/Button/Button.stories.tsx에 위치합니다.
+```
+/src/stories
+ ㄴ /Button
+    ㄴ Button.stories.tsx
+ ㄴ /Form
+    ㄴ Form.stories.tsx
+
+```
 
 ---
 
