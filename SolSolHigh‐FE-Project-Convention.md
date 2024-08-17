@@ -1,4 +1,13 @@
+### Axios 사용 컨벤션
+- axios url은 `src/apis/axiosConfig.ts`에서 import한 도메인명, 엔드포인트명 등을 조합하여 명시합니다.
+(현재는 api 명세서 합의가 되지 않았기에 엔드포인트 추가 정의, 수정 필요)
+```ts
+    const loginHandler = async () => {
+      await api.post(REQUEST_DOMAINS.auth + "/login");
+    };
+```
 
+<br/><br/>
 
 ### 컴포넌트 네이밍 컨벤션
 - 컴포넌트는 항상 파스칼 케이스로 선언합니다.
