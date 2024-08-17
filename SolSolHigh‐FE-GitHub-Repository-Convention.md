@@ -5,6 +5,7 @@
 - 📐 Chore : 개발환경 세팅, 문서 작성, 배포 이슈
 - 📣 Merge : Pull Request, Merge 시 사용
 - 🙏 Request : FE 팀에(FE팀 내 서로, BE팀에서) 요청할 내용을 작성하는 문서에 달아줍니다.
+- 💥 Bug : 버그 사항이 발생하였을 때 기록
 
 <br><br><br>
 
@@ -101,23 +102,28 @@ ex) [Feat] 포스트 업로드 버튼 디자인
 **풀 리퀘스트 템플릿**
 
 ```markdown
-🥥 Contents
+## 🥥 Contents
 
 - 작업한 사항들에 대한 상세 설명
 - 필요할 경우 관련 코드 기입
 
-📸 Screenshot
+## 📸 Screenshot
 
 - 구현된 기능들 촬영
 - 필수 사항 x
 
-⚓ Related Issue
+## ⚓ Related Issue
 
 - PR 에 관련된 이슈들 등록
 - #이슈번호
 - 만약 해당 이슈들을 닫을 수 있다면 -> close #이슈번호
 
-📚 Reference
+## 📚 Reference
 
 - PR 작업 중 참고한 자료, 문서들 기입
+```
+
+**풀 리퀘스트에서의 머지 커밋**
+```
+[PR]: #이슈번호 -> 타겟브랜치
 ```
