@@ -106,9 +106,9 @@ type TServer = {
 
 ```
 
----
+<br/><br/>
 
-## 프로젝트 파일 구조
+### 프로젝트 파일 구조
 ```
 .
 ├── public/
@@ -127,3 +127,10 @@ type TServer = {
     ├── utils
     └── pages
 ```
+
+<br/><br/>
+
+### z-index 구조
+tailwind 의 기준에 맞춰 0 ~ 50 사이에서 조정
+
+- top-bar, nav : 30
