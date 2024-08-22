@@ -91,6 +91,17 @@ type TServer = {
 }
 ```
 
+<br/>
+
+- enum 선언은 접두사 `E`를 붙여 정의합니다.
+```ts
+enum EResize = {
+  MOB,
+  TABLET,
+  DESKTOP
+}
+```
+
 <br/><br/>
 
 ### 스토리북 작성 컨벤션
