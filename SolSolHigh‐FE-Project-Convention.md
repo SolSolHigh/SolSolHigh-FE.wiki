@@ -107,9 +107,9 @@ enum EResize = {
 ### 스토리북 작성 컨벤션
 - 각 컴포넌트의 스토리는 해당 컴포넌트 파일과 동일한 이름인, ComponentName.stories.tsx 형식으로 파일을 작성합니다.
 - 컴포넌트에 대한 상세한 설명이 필요한 경우, 스토리가 위치한 디렉토리에서 ComponentName.mdx를 작성하여 컴포넌트에 대한 설명을 제공합니다.
-- 스토리북 파일은 src/stories 디렉토리 내에서 도메인별로 구분되어 관리됩니다. 예를 들어, Button 컴포넌트의 스토리북 파일은 src/stories/Button/Button.stories.tsx에 위치합니다.
+- 스토리북 파일은 컴포넌트가 위치한 디렉토리에 위치합니다. 예를 들어, Button 컴포넌트의 스토리북 파일은 src/components/atoms/Button/Button.stories.tsx에 위치합니다.
 ```
-/src/stories
+/src/components/atoms
  ㄴ /Button
     ㄴ Button.stories.tsx
  ㄴ /Form
